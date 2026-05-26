@@ -25,7 +25,7 @@ def main():
     parser.add_argument("-s", "--dev-serial", help="Device Serial Number if it does not have an IMEI number")
     subparsers = parser.add_subparsers(dest="command")
     dload = subparsers.add_parser("download", help="download a firmware")
-    dload.add_argument("-v", "--fw-ver", help="firmware version to download", required=False)
+    dload.add_argument("-v", "--fw-ver", help="firmware version to download", required=True)
     dload.add_argument("-R", "--resume", help="resume an unfinished download", action="store_true")
     dload.add_argument("-M", "--show-md5", help="print the expected MD5 hash of the downloaded file", action="store_true")
     dload.add_argument("-D", "--do-decrypt", help="auto-decrypt the downloaded file after downloading", action="store_true")
